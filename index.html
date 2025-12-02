@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stackly| AI-Powered Learning</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+      <!-- Navigation -->
+    <nav>
+        <div class="container nav-wrapper">
+            <a href="index.html" class="logo">
+                <img src="./stackly.png" alt="Edura Logo">
+                
+            </a>
+            
+            <ul class="nav-menu">
+                <!-- DROPDOWN ITEM -->
+                <li class="dropdown-item">
+                    <a href="index.html" class="active dropdown-trigger">Home <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="index.html"> Home1</a></li>
+                        <li><a href="index2.html">Home2</a></li>
+                        
+                    </ul>
+                </li>
+                <!-- END DROPDOWN -->
+                
+                <li><a href="course.html">Courses</a></li>
+               
+                <li><a href="./about.html">About</a></li>
+                <li><a href="./dashboard.html">Dashboard</a></li>
+                <li><a href="./contact.html">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                
+                <a href="login.html" class="btn btn-primary">Login</a>
+            </div>
+            
+            <div class="hamburger"><i class="fas fa-bars"></i></div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="glow glow-1"></div>
+        <div class="glow glow-2"></div>
+
+        <div class="container hero-grid">
+            <div class="hero-content reveal">
+                <div class="hero-tag">🚀 Validated by Industry Leaders</div>
+                <h1>Master Skills for the <span class="gradient-text">Future Economy</span></h1>
+                <p>Join an interactive ecosystem of 10,000+ learners. We combine AI-driven curriculum with real-world mentorship.</p>
+                
+                <div style="display: flex; gap: 15px; flex-wrap: wrap; justify-content: center;">
+                    <a href="#ai-tools" class="btn btn-primary">Try AI Syllabus ✨</a>
+                    <a href="course.html" class="btn btn-glass"><i class="fas fa-play"></i> View Courses</a>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat">
+                        <h3><span class="counter" data-target="10">0</span>k+</h3>
+                        <p>Active Learners</p>
+                    </div>
+                    <div class="stat">
+                        <h3><span class="counter" data-target="94">0</span>%</h3>
+                        <p>Completion Rate</p>
+                    </div>
+                    <div class="stat">
+                        <h3><span class="counter" data-target="200">0</span>+</h3>
+                        <p>Expert Mentors</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modern Card Visual -->
+            <div class="hero-visual reveal">
+                <div class="visual-card vc-back">
+                    <img src="./fs.webp" alt="Learning">
+                </div>
+                <div class="visual-card vc-main">
+                    <img src="./ab2.webp" alt="Students">
+                    <div style="padding: 20px; background: var(--bg-card);">
+                        <div style="display:flex; align-items:center; gap:10px;">
+                            <i class="fas fa-check-circle" style="color: #10b981;"></i>
+                            <h4 style="margin:0;">Full Stack Certification</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Syllabus Generator Section -->
+    <section id="ai-tools" class="ai-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2><span class="gradient-text">AI Architect</span></h2>
+                <p>Not sure where to start? Let Gemini build your perfect syllabus.</p>
+            </div>
+            
+            <div class="ai-tool-box reveal">
+                <div style="text-align: center;">
+                    <h3 style="font-size: 1.8rem; margin-bottom: 10px;">Personal Learning Path Generator</h3>
+                    <p style="color: var(--text-muted);">Enter any skill you want to master (e.g., "Quantum Computing", "French Cooking", "Python").</p>
+                </div>
+
+                <div class="input-group">
+                    <input type="text" id="topicInput" class="ai-input" placeholder="What do you want to learn today?" onkeypress="handleKeyPress(event)">
+                    <button class="btn btn-primary" onclick="generateSyllabus()">Generate Syllabus ✨</button>
+                </div>
+
+                <div id="aiResult" class="ai-result">
+                    <h4><i class="fas fa-robot"></i> Your Custom 4-Week Plan</h4>
+                    <div id="aiContent" class="ai-content"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Infinite Marquee Brands -->
+    <section class="brands-section">
+        <div class="marquee-container">
+            <div class="marquee-content">
+                <div class="brand-item"><i class="fab fa-google"></i> Google</div>
+                <div class="brand-item"><i class="fab fa-amazon"></i> Amazon</div>
+                <div class="brand-item"><i class="fab fa-spotify"></i> Spotify</div>
+                <div class="brand-item"><i class="fab fa-microsoft"></i> Microsoft</div>
+                <div class="brand-item"><i class="fab fa-airbnb"></i> Airbnb</div>
+                <div class="brand-item"><i class="fab fa-uber"></i> Uber</div>
+                <div class="brand-item"><i class="fab fa-google"></i> Google</div>
+                <div class="brand-item"><i class="fab fa-amazon"></i> Amazon</div>
+                <div class="brand-item"><i class="fab fa-spotify"></i> Spotify</div>
+                <div class="brand-item"><i class="fab fa-microsoft"></i> Microsoft</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bento Grid Features -->
+    <section id="features" class="bento-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Everything you need to <span class="gradient-text">excel</span></h2>
+                <p>A unified platform designed for the modern learner.</p>
+            </div>
+
+            <div class="bento-grid">
+                <!-- Box 1: Large -->
+                <div class="bento-box span-2 reveal">
+                    <div>
+                        <div class="bento-icon"><i class="fas fa-users-cog"></i></div>
+                        <h3>1-on-1 Expert Mentorship</h3>
+                        <p style="color:var(--text-muted); margin-top:10px;">Get personalized guidance from seniors at top tech companies. Weekly code reviews and career pathing included.</p>
+                    </div>
+                    <i class="fas fa-users-cog bento-bg-icon"></i>
+                </div>
+
+                <!-- Box 2: Tall -->
+                <div class="bento-box span-row-2 reveal">
+                    <div>
+                        <div class="bento-icon"><i class="fas fa-mobile-alt"></i></div>
+                        <h3>Mobile First Learning</h3>
+                        <p style="color:var(--text-muted); margin-top:10px;">Download lessons and learn offline. Sync progress across all devices instantly.</p>
+                    </div>
+                    
+                </div>
+
+                <!-- Box 3 -->
+                <div class="bento-box reveal">
+                    <div class="bento-icon"><i class="fas fa-certificate"></i></div>
+                    <h3>Global Certificates</h3>
+                    <p style="color:var(--text-muted); font-size: 0.9rem;">Accredited by major universities worldwide.</p>
+                </div>
+
+                <!-- Box 4 -->
+                <div class="bento-box reveal">
+                    <div class="bento-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3>AI Analytics</h3>
+                    <p style="color:var(--text-muted); font-size: 0.9rem;">Track your learning velocity and weak points.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Course Section -->
+    <section id="courses" class="courses-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Explore Popular <span class="gradient-text">Pathways</span></h2>
+            </div>
+            
+            <div class="filter-tabs reveal">
+                <span class="tab active" data-filter="all">All</span>
+                <span class="tab" data-filter="development">Development</span>
+                <span class="tab" data-filter="design">Design</span>
+                <span class="tab" data-filter="ai">AI & Data</span>
+                <span class="tab" data-filter="business">Business</span>
+            </div>
+
+            <div class="courses-grid">
+                <!-- Card 1 -->
+                <div class="course-card reveal" data-category="development">
+                    <div class="course-image">
+                        <img src="./js.webp" alt="React">
+                        <div class="overlay"></div>
+                    </div>
+                    <div class="course-details">
+                        <div class="course-meta">
+                            <span>Development</span>
+                            <span><i class="fas fa-star" style="color:#fbbf24"></i> 4.9</span>
+                        </div>
+                        <h3>Advanced React & Next.js Patterns</h3>
+                        <p>Master server components and modern state management.</p>
+                        <div class="instructor-row">
+                            <img src="./p2.webp" alt="Dev">
+                            <span>Chris Wilson</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="course-card reveal" data-category="design">
+                    <div class="course-image">
+                        <img src="./web dev 2.webp" alt="Design">
+                        <div class="overlay"></div>
+                    </div>
+                    <div class="course-details">
+                        <div class="course-meta">
+                            <span>Design</span>
+                            <span><i class="fas fa-star" style="color:#fbbf24"></i> 4.8</span>
+                        </div>
+                        <h3>Product Design System Architecture</h3>
+                        <p>Build scalable UI kits using Figma and Variables.</p>
+                        <div class="instructor-row">
+                            <img src="./p3.webp" alt="Des">
+                            <span>Sarah Jenkins</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="course-card reveal" data-category="ai">
+                    <div class="course-image">
+                        <img src="./ai.webp" alt="AI">
+                        <div class="overlay"></div>
+                    </div>
+                    <div class="course-details">
+                        <div class="course-meta">
+                            <span>AI & Data</span>
+                            <span><i class="fas fa-star" style="color:#fbbf24"></i> 5.0</span>
+                        </div>
+                        <h3>Large Language Models for Devs</h3>
+                        <p>Integrate OpenAI and LangChain into your apps.</p>
+                        <div class="instructor-row">
+                            <img src="./p2.webp" alt="AI">
+                            <span>Dr. Ali Kahn</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="course-card reveal" data-category="business">
+                    <div class="course-image">
+                        <img src="./dsa.webp" alt="Business">
+                        <div class="overlay"></div>
+                    </div>
+                    <div class="course-details">
+                        <div class="course-meta">
+                            <span>Business</span>
+                            <span><i class="fas fa-star" style="color:#fbbf24"></i> 4.7</span>
+                        </div>
+                        <h3>Digital Strategy & Analytics</h3>
+                        <p>Learn to drive growth with data-driven marketing.</p>
+                        <div class="instructor-row">
+                            <img src="p1.webp" alt="Bus">
+                            <span>Elena Rodriguez</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 50px;">
+                <a href="course.html" class="btn btn-glass">View All Courses</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-box reveal">
+                <h2>Ready to Start Your <span class="gradient-text">Journey?</span></h2>
+                <p style="color: #94a3b8; margin-bottom: 30px; max-width: 600px; margin-left: auto; margin-right: auto;">Join the fastest growing community of developers and designers. Get unlimited access today.</p>
+                <button class="btn btn-primary"><a href="./contact.html">Get Started for Free</a></button>
+                <p style="font-size: 0.8rem; margin-top: 15px; color: #64748b;">No credit card required • Cancel anytime</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo"><img src="./stackly.png" alt=""></a>
+                    <p>Empowering the next generation of creators through accessible, high-quality technical education.</p>
+              <div style="margin-top: 20px; display: flex; gap: 15px;">
+    <a href="https://twitter.com">
+        <i class="fab fa-twitter"></i>
+    </a>
+
+    <a href="https://github.com">
+        <i class="fab fa-github"></i>
+    </a>
+
+    <a href="https://discord.gg/yourinvitecode">
+        <i class="fab fa-discord"></i>
+    </a>
+
+    <a href="https://instagram.com">
+        <i class="fab fa-instagram"></i>
+    </a>
+
+   
+</div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Platform</h4>
+                    <ul>
+                        <li><a href="courses.html">Browse Courses</a></li>
+                        <li><a href="./dashboard.html">Dashboard</a></li>
+                        <li><a href="login.html">Login</a></li>
+                        
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="./index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        
+                        
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Newsletter</h4>
+                    <p style="color: #64748b; font-size: 0.9rem; margin-bottom: 15px;">Latest tech trends in your inbox.</p>
+                    <form class="subscribe-form">
+                        <input type="email" placeholder="Email address">
+                        <button><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div style="text-align: center; border-top: 1px solid var(--border); padding-top: 20px; color: #64748b; font-size: 0.85rem;">
+                &copy; 2025 Stackly Inc. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Error Page Overlay -->
+    <div id="errorPage" class="error-page">
+        <div class="error-content">
+            <div class="error-icon"><i class="fas fa-wifi"></i></div>
+            <h1>Connection Lost</h1>
+            <h2>AI Service Unavailable</h2>
+            <p>We couldn't connect to the Edura Intelligence Engine. This usually happens when the API integration is missing or misconfigured.</p>
+            <button class="btn btn-primary" onclick="toggleErrorPage(false)">Return Home</button>
+        </div>
+    </div>
+
+    <!-- External JS -->
+    <script src="script.js" defer></script>
+</body>
+</html>

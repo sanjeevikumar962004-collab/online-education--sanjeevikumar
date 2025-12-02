@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edura | Browse All Courses</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+      <nav>
+        <div class="container nav-wrapper">
+            <a href="index.html" class="logo">
+                <img src="./stackly.png" alt="Edura Logo">
+                
+            </a>
+            
+            <ul class="nav-menu">
+                <li><a href="./index.html" >Home</a></li>
+                <li><a href="./course.html"class="active">Courses</a></li>
+                <li><a href="./about.html">About</a></li>
+                <li><a href="./dashboard.html">Dashboard</a></li>
+                <li><a href="./contact.html">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                
+                <a href="./login.html" class="btn btn-primary">Login</a>
+            </div>
+            
+            <div class="hamburger"><i class="fas fa-bars"></i></div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1>Explore Our <span class="gradient-text">Catalogue</span></h1>
+            <p>Access over 5,000 courses taught by industry experts. Filter by category or search to find your next skill.</p>
+        </div>
+    </header>
+
+    
+
+    <!-- Search & Filter Bar -->
+    <div class="filter-section">
+        <div class="container">
+            <div class="filter-bar">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="searchInput" placeholder="Search Python, Design, AI...">
+                </div>
+                <div class="category-tags">
+                    <button class="tag-btn active" data-filter="all">All</button>
+                    <button class="tag-btn" data-filter="development">Development</button>
+                    <button class="tag-btn" data-filter="design">Design</button>
+                    <button class="tag-btn" data-filter="business">Business</button>
+                    <button class="tag-btn" data-filter="marketing">Marketing</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Courses Grid -->
+    <section class="courses-grid-section">
+        <div class="container">
+            <div class="courses-grid" id="coursesContainer">
+                
+                <!-- Card 1 -->
+                <div class="course-card" data-category="development" data-title="Advanced React Next.js">
+                    <div class="course-image">
+                        <img src="./js.webp" alt="React">
+                    </div>
+                    <div class="course-details">
+                        <div class="course-meta">
+                            <span>Development</span>
+                            <span><i class="fas fa-star" style="color:#fbbf24"></i> 4.9</span>
+                        </div>
+                        <h3>Advanced React & Next.js Patterns</h3>
+                        <p>Master server components and modern state management.</p>
+                        <div class="instructor-row">
+                            <img src="p2.webp" alt="Dev">
+                            <span>Chris Wilson</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="course-card" data-category="design" data-title="Product Design System">
+                    <div class="course-image">
+                        <img src="web dev 2.webp" alt="Design">
+                    </div>
+                    <div class="course-details">
+                        <div class="course-meta">
+                            <span>Design</span>
+                            <span><i class="fas fa-star" style="color:#fbbf24"></i> 4.8</span>
+                        </div>
+                        <h3>Product Design System Architecture</h3>
+                        <p>Build scalable UI kits using Figma and Variables.</p>
+                        <div class="instructor-row">
+                            <img src="p3.webp" alt="Des">
+                            <span>Sarah Jenkins</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="course-card" data-category="business" data-title="Digital Strategy Analytics">
+                    <div class="course-image">
+                        <img src="./dsa.webp" alt="Business">
+                    </div>
+                    <div class="course-details">
+                        <div class="course-meta">
+                            <span>Business</span>
+                            <span><i class="fas fa-star" style="color:#fbbf24"></i> 4.7</span>
+                        </div>
+                        <h3>Digital Strategy & Analytics</h3>
+                        <p>Learn to drive growth with data-driven marketing.</p>
+                        <div class="instructor-row">
+                            <img src="p1.webp" alt="Bus">
+                            <span>Elena Rodriguez</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="course-card" data-category="marketing" data-title="Social Media Masterclass">
+                    <div class="course-image">
+                        <img src="ui2.webp" alt="Marketing">
+                    </div>
+                    <div class="course-details">
+                        <div class="course-meta">
+                            <span>Marketing</span>
+                            <span><i class="fas fa-star" style="color:#fbbf24"></i> 4.6</span>
+                        </div>
+                        <h3>Social Media Growth Hacking</h3>
+                        <p>Scale your brand from 0 to 100k followers organically.</p>
+                        <div class="instructor-row">
+                            <img src="p1.webp" alt="Mark">
+                            <span>David Kim</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="course-card" data-category="development" data-title="Python Data Science">
+                    <div class="course-image">
+                        <img src="py.webp" alt="Python">
+                    </div>
+                    <div class="course-details">
+                        <div class="course-meta">
+                            <span>Development</span>
+                            <span><i class="fas fa-star" style="color:#fbbf24"></i> 4.9</span>
+                        </div>
+                        <h3>Python for Data Science Bootcamp</h3>
+                        <p>From zero to hero in Python, Pandas, and Plotly.</p>
+                        <div class="instructor-row">
+                            <img src="p3.webp" alt="Dev">
+                            <span>Anita Roy</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="course-card" data-category="design" data-title="3D Modeling Blender">
+                    <div class="course-image">
+                        <img src="3d.webp" alt="3D">
+                    </div>
+                    <div class="course-details">
+                        <div class="course-meta">
+                            <span>Design</span>
+                            <span><i class="fas fa-star" style="color:#fbbf24"></i> 5.0</span>
+                        </div>
+                        <h3>3D Modeling with Blender 4.0</h3>
+                        <p>Create stunning 3D assets and animations from scratch.</p>
+                        <div class="instructor-row">
+                            <img src="p2.webp" alt="Des">
+                            <span>Marcus Chen</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section (NEW) -->
+    <section class="pricing-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Simple, Transparent <span class="gradient-text">Pricing</span></h2>
+                <p>Start for free, upgrade to unlock your full potential.</p>
+            </div>
+            
+            <div class="pricing-grid">
+                <!-- Free Card -->
+                <div class="pricing-card reveal">
+                    <h3>Starter</h3>
+                    <div class="price">$0<span>/mo</span></div>
+                    <p>Perfect for exploring and hobbyists.</p>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Access to 50+ free courses</li>
+                        <li><i class="fas fa-check"></i> Basic community support</li>
+                        <li><i class="fas fa-check"></i> Mobile app access</li>
+                        <li><i class="fas fa-check"></i> Weekly newsletter</li>
+                    </ul>
+                    <a href="error.html" class="btn btn-glass">Get Started Free</a>
+                </div>
+
+                <!-- Pro Card (Popular) -->
+                <div class="pricing-card popular reveal">
+                    <div class="popular-badge">Most Popular</div>
+                    <h3>Pro Learner</h3>
+                    <div class="price">$29<span>/mo</span></div>
+                    <p>For serious learners and career switchers.</p>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Unlimited access to all courses</li>
+                        <li><i class="fas fa-check"></i> Recognized Professional Certificates</li>
+                        <li><i class="fas fa-check"></i> 1-on-1 Mentorship sessions</li>
+                        <li><i class="fas fa-check"></i> Offline downloads</li>
+                        <li><i class="fas fa-check"></i> Exclusive webinars</li>
+                    </ul>
+                    <a href="error.html" class="btn btn-primary">Go Pro Now</a>
+                </div>
+
+                <!-- Team Card -->
+                <div class="pricing-card reveal">
+                    <h3>Team</h3>
+                    <div class="price">$99<span>/mo</span></div>
+                    <p>For small teams, startups, and groups.</p>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Up to 5 team members</li>
+                        <li><i class="fas fa-check"></i> Team analytics dashboard</li>
+                        <li><i class="fas fa-check"></i> Single Sign-On (SSO)</li>
+                        <li><i class="fas fa-check"></i> Priority email support</li>
+                        <li><i class="fas fa-check"></i> Custom learning paths</li>
+                    </ul>
+                    <a href="error.html" class="btn btn-glass">Contact Sales</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo"><img src="./stackly.png" alt=""></a>
+                    <p>Empowering the next generation of creators through accessible, high-quality technical education.</p>
+              <div style="margin-top: 20px; display: flex; gap: 15px;">
+    <a href="https://twitter.com">
+        <i class="fab fa-twitter"></i>
+    </a>
+
+    <a href="https://github.com">
+        <i class="fab fa-github"></i>
+    </a>
+
+    <a href="https://discord.gg/yourinvitecode">
+        <i class="fab fa-discord"></i>
+    </a>
+
+    <a href="https://instagram.com">
+        <i class="fab fa-instagram"></i>
+    </a>
+
+   
+</div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Platform</h4>
+                    <ul>
+                        <li><a href="courses.html">Browse Courses</a></li>
+                        <li><a href="./dashboard.html">Dashboard</a></li>
+                        <li><a href="login.html">Login</a></li>
+                        
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="./index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        
+                        
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Newsletter</h4>
+                    <p style="color: #64748b; font-size: 0.9rem; margin-bottom: 15px;">Latest tech trends in your inbox.</p>
+                    <form class="subscribe-form">
+                        <input type="email" placeholder="Email address">
+                        <button><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div style="text-align: center; border-top: 1px solid var(--border); padding-top: 20px; color: #64748b; font-size: 0.85rem;">
+                &copy; 2025 Stackly Inc. All rights reserved.
+            </div>
+        </div>
+    </footer>
+    <!-- External JS -->
+    <script src="script.js" defer></script>
+</body>
+</html>

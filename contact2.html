@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edura | Contact Us</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+     <nav>
+        <div class="container nav-wrapper">
+            <a href="index2.html" class="logo">
+                <img src="./stackly.png" alt="Edura Logo">
+                
+            </a>
+            
+            <ul class="nav-menu">
+                <li><a href="./index2.html" >Home</a></li>
+                <li><a href="./courses2.html">Courses</a></li>
+                <li><a href="./about2.html">About</a></li>
+                <li><a href="./dashboard2.html">Dashboard</a></li>
+                <li><a href="./contact2.html"class="active">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                
+                <a href="./login.html" class="btn btn-primary">Login</a>
+            </div>
+            
+            <div class="hamburger"><i class="fas fa-bars"></i></div>
+        </div>
+    </nav>
+
+    <!-- Hero V2 (Compact) -->
+    <header class="hero-v2" style="padding-top: 120px; padding-bottom: 40px;">
+        <div class="container" style="text-align: center; display: block;">
+            <h1 style="font-size: 3rem;">We're Here to <span class="gradient-text">Help</span></h1>
+            <p style="margin: 0 auto;">Questions, bugs, or just want to say hi? Drop us a line.</p>
+        </div>
+    </header>
+
+    <!-- Split Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                
+                <!-- Left: Info & Map -->
+                <div class="contact-info reveal">
+                    <div class="info-card">
+                        <div class="icon-box"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4>Support</h4>
+                            <p>help@edura.com</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="icon-box"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h4>Stackly Salem</h4>
+                            <p>Tamil Nadu, India</p>
+                        </div>
+                    </div>
+
+                    <!-- Embedded Map -->
+                    <div class="map-container" style="height: 300px; margin-top: 30px;">
+                        <iframe 
+                            width="100%" height="100%" 
+                            id="gmap_canvas" 
+                            src="https://maps.google.com/maps?q=Stackly%20Salem&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+                            frameborder="0" scrolling="no" marginheight="0" marginwidth="0">
+                        </iframe>
+                    </div>
+                </div>
+
+                <!-- Right: Glass Form -->
+                <div class="contact-form-wrapper reveal">
+                    <h3 style="margin-bottom: 20px;">Send a Message</h3>
+                    <form class="contact-form" onsubmit="handleFormSubmit(event, 'contact')">
+                        <div class="form-group span-2">
+                            <label>Name</label>
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group span-2">
+                            <label>Email</label>
+                            <input type="email" placeholder="you@company.com" required>
+                        </div>
+                        <div class="form-group span-2">
+                            <label>Message</label>
+                            <textarea placeholder="How can we help?" rows="6" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary span-2">Send Message</button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Modern Accordion FAQ -->
+    <section class="faq-modern-section" style="background: linear-gradient(180deg, var(--bg-body) 0%, rgba(99,102,241,0.05) 100%);">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Common <span class="gradient-text">Questions</span></h2>
+            </div>
+            
+            <div class="faq-grid reveal">
+                <div class="faq-item">
+                    <div class="faq-question">Is the certificate valid globally? <i class="fas fa-chevron-down"></i></div>
+                    <div class="faq-answer">Yes! Our certificates are recognized by top tech companies and universities around the world. We adhere to industry standards.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Can I learn at my own pace? <i class="fas fa-chevron-down"></i></div>
+                    <div class="faq-answer">Absolutely. You have lifetime access to the course materials. The AI syllabus adapts to your schedule.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Do you offer refunds? <i class="fas fa-chevron-down"></i></div>
+                    <div class="faq-answer">We offer a 30-day "no questions asked" money-back guarantee if you are not satisfied with the platform.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (Same as others) -->
+   
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo"><img src="./stackly.png" alt=""></a>
+                    <p>Empowering the next generation of creators through accessible, high-quality technical education.</p>
+              <div style="margin-top: 20px; display: flex; gap: 15px;">
+    <a href="https://twitter.com">
+        <i class="fab fa-twitter"></i>
+    </a>
+
+    <a href="https://github.com">
+        <i class="fab fa-github"></i>
+    </a>
+
+    <a href="https://discord.gg/yourinvitecode">
+        <i class="fab fa-discord"></i>
+    </a>
+
+    <a href="https://instagram.com">
+        <i class="fab fa-instagram"></i>
+    </a>
+
+   
+</div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Platform</h4>
+                    <ul>
+                        <li><a href="courses2.html">Browse Courses</a></li>
+                        <li><a href="./dashboard2.html">Dashboard</a></li>
+                        <li><a href="login.html">Login</a></li>
+                        
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="./index2.html">Home</a></li>
+                        <li><a href="about2.html">About</a></li>
+                        <li><a href="contact2.html">Contact</a></li>
+                        
+                        
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Newsletter</h4>
+                    <p style="color: #64748b; font-size: 0.9rem; margin-bottom: 15px;">Latest tech trends in your inbox.</p>
+                    <form class="subscribe-form">
+                        <input type="email" placeholder="Email address">
+                        <button><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div style="text-align: center; border-top: 1px solid var(--border); padding-top: 20px; color: #64748b; font-size: 0.85rem;">
+                &copy; 2025 Stackly Inc. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Simple script for accordion logic
+        document.querySelectorAll('.faq-question').forEach(item => {
+            item.addEventListener('click', () => {
+                const parent = item.parentElement;
+                parent.classList.toggle('active');
+            });
+        });
+    </script>
+</body>
+</html>
