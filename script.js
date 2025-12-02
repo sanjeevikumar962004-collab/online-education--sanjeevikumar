@@ -356,6 +356,24 @@ document.addEventListener('DOMContentLoaded', () => {
             filterCourses(activeTag ? activeTag.getAttribute('data-filter') : 'all', e.target.value);
         });
     }
+    // NEW CODE: Handle the Icon Click
+if (searchIcon && searchInput) {
+    searchIcon.addEventListener('click', () => {
+        const query = searchInput.value.trim(); // Get text without extra spaces
+
+        if (query.length > 0) {
+            // Case 1: Input has text -> Go to Error Page
+            // Change 'error.html' to your actual file name
+            window.location.href = "error.html"; 
+        } else {
+            // Case 2: Input is empty -> Show warning
+            alert("Please fill in the search field first.");
+            
+            // Optional: Focus back on the input and change placeholder style
+            searchInput.focus();
+        }
+    });
+}
 
     // 7. NEWSLETTER FORM HANDLING
     const newsletterForm = document.querySelector('.subscribe-form');

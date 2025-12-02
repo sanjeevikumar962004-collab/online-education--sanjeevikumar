@@ -23,28 +23,30 @@
 
     <!-- Navigation -->
       <nav>
-        <div class="container nav-wrapper">
-            <a href="index2.html" class="logo">
-                <img src="./stackly.png" alt="Edura Logo">
+    <div class="container nav-wrapper">
+        <a href="index2.html" class="logo">
+            <img src="./stackly.png" alt="Edura Logo">
+        </a>
+        
+        <ul class="nav-menu">
+            <li class="dropdown-item">
+                <a href="index2.html" >Home <i class="fas fa-chevron-down"></i></a>
                 
-            </a>
+            </li>
             
-            <ul class="nav-menu">
-                <li><a href="./index2.html" >Home</a></li>
-                <li><a href="./courses2.html">Courses</a></li>
-                <li><a href="./about2.html">About</a></li>
-                <li><a href="./dashboard2.html"class="active">Dashboard</a></li>
-                <li><a href="./contact2.html">Contact</a></li>
-            </ul>
+            <li><a href="courses2.html">Courses</a></li>
+            <li><a href="./about2.html">About</a></li>
+            <li><a href="./dashboard2.html"class="active dropdown-trigger">Dashboard</a></li>
+            <li><a href="./contact2.html">Contact</a></li>
 
-            <div class="nav-actions">
-                
-                <a href="./login.html" class="btn btn-primary">Login</a>
-            </div>
-            
-            <div class="hamburger"><i class="fas fa-bars"></i></div>
-        </div>
-    </nav>
+            <li class="mobile-login-btn">
+                <a href="login.html" class="btn btn-primary">Login</a>
+            </li>
+        </ul>
+
+        <div class="hamburger"><i class="fas fa-bars"></i></div>
+    </div>
+</nav>
 
     <!-- Dashboard Content -->
     <section class="dashboard-section">
@@ -56,7 +58,7 @@
                     <h1>Education Analytics <span class="gradient-text">Dashboard</span></h1>
                     <p>Welcome back, Academic Director 👋</p>
                 </div>
-                <button class="btn btn-glass"><i class="fas fa-download"></i> Export Report</button>
+                <button class="btn btn-glass"><i class="fas fa-download"></i> <a href="error.html">Export Report</a></button>
             </div>
 
             <!-- Stats Row -->
@@ -126,7 +128,7 @@
             <div class="table-section glass-panel reveal">
                 <div class="table-header">
                     <h3><i class="fas fa-chalkboard-teacher"></i> Instructor Performance</h3>
-                    <a href="#" class="view-all-link">View All</a>
+                    <a href="./error.html" class="view-all-link">View All</a>
                 </div>
                 <div class="table-responsive">
                     <table class="dashboard-table">

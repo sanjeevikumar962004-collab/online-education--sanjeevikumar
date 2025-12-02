@@ -19,29 +19,32 @@
 <body>
 
     <!-- Navigation -->
-      <nav>
-        <div class="container nav-wrapper">
-            <a href="index.html" class="logo">
-                <img src="./stackly.png" alt="Edura Logo">
+          <!-- Navigation -->
+    <nav>
+    <div class="container nav-wrapper">
+        <a href="index.html" class="logo">
+            <img src="./stackly.png" alt="Edura Logo">
+        </a>
+        
+        <ul class="nav-menu">
+            <li class="dropdown-item">
+                <a href="index.html" >Home <i class="fas fa-chevron-down"></i></a>
                 
-            </a>
+            </li>
             
-            <ul class="nav-menu">
-                <li><a href="./index.html" >Home</a></li>
-                <li><a href="./course.html"class="active">Courses</a></li>
-                <li><a href="./about.html">About</a></li>
-                <li><a href="./dashboard.html">Dashboard</a></li>
-                <li><a href="./contact.html">Contact</a></li>
-            </ul>
+            <li><a href="course.html"class="active dropdown-trigger">Courses</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./dashboard.html">Dashboard</a></li>
+            <li><a href="./contact.html">Contact</a></li>
 
-            <div class="nav-actions">
-                
-                <a href="./login.html" class="btn btn-primary">Login</a>
-            </div>
-            
-            <div class="hamburger"><i class="fas fa-bars"></i></div>
-        </div>
-    </nav>
+            <li class="mobile-login-btn">
+                <a href="login.html" class="btn btn-primary">Login</a>
+            </li>
+        </ul>
+
+        <div class="hamburger"><i class="fas fa-bars"></i></div>
+    </div>
+</nav>
 
     <!-- Page Header -->
     <header class="page-header">
@@ -58,9 +61,9 @@
         <div class="container">
             <div class="filter-bar">
                 <div class="search-box">
-                    <i class="fas fa-search"></i>
-                    <input type="text" id="searchInput" placeholder="Search Python, Design, AI...">
-                </div>
+    <input type="text" id="searchInput" placeholder="Search Python, Design, AI...">
+    <i class="fas fa-search" id="searchIcon"></i>
+</div>
                 <div class="category-tags">
                     <button class="tag-btn active" data-filter="all">All</button>
                     <button class="tag-btn" data-filter="development">Development</button>
@@ -68,6 +71,8 @@
                     <button class="tag-btn" data-filter="business">Business</button>
                     <button class="tag-btn" data-filter="marketing">Marketing</button>
                 </div>
+                
+                
             </div>
         </div>
     </div>
